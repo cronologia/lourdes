@@ -146,6 +146,12 @@
       "timestamp": "20260314101021",
       "checkedAt": "2026-08-10"
     },
+    "https://www.vatican.va/archive/aas/documents/AAS-17-1925-ocr.pdf": {
+      "refId": "aas-17-1925",
+      "archiveUrl": "https://web.archive.org/web/20261005024658/https://www.vatican.va/archive/aas/documents/AAS-17-1925-ocr.pdf",
+      "timestamp": "20261005024658",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/archive/aas/index_sp.htm": {
       "refId": "vatican-aas-archive",
       "archiveUrl": "https://web.archive.org/web/20260725154604/https://www.vatican.va/archive/aas/index_sp.htm",
@@ -169,6 +175,12 @@
       "archiveUrl": "https://web.archive.org/web/20260719132954/https://www.vatican.va/content/pius-ix/en/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
       "timestamp": "20260719132954",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html": {
+      "refId": "vatican-ineffabilis",
+      "archiveUrl": "https://web.archive.org/web/20261223132942/https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
+      "timestamp": "20261223132942",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_02071957_le-pelerinage-de-lourdes.html": {
       "refId": "vatican-pelerinage-lourdes",
