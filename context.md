@@ -32,10 +32,10 @@ count (as of 2025). Four churches were built at the grotto between 1866 and
 | 1858-02-21 | Jacomet interrogation | verified (Sanctuary site) |
 | 1858-02-25 | spring uncovered (9th reported apparition) | verified |
 | 1858-03-25 | "Immaculate Conception" statement, reported in Gascon | verified (as a report) |
-| 1858-06 | civil authorities close the grotto; reopened 5 Oct 1858 | **unverified** — 7 vs 15 June, reopening tertiary-sourced (see dateNote) |
+| 1858-06 | civil authorities close the grotto; reopened 5 Oct 1858 | steps, not rival dates: prefect's order 7 June, mayor's order 8 June, barriers 15 June; originals not seen, so still unverified |
 | 1858-07-28 | episcopal commission opened | verified |
 | 1862-01-18 | Laurence decree — THE approval document | verified; decree text quoted on the Sanctuary's recognition page |
-| 1862-01-18 | the SAME decree recognizes the first seven cures | verified (Sanctuary's list of recognized cures) |
+| 1862-01-18 | the bishop recognizes the first seven cures the same day; same document or a separate one is NOT settled | verified (Sanctuary's list of recognized cures) |
 | 1866-05-19 | crypt opened — the first church at the grotto | verified (Lourdes Tourist Office; Sanctuary keeps the anniversary) |
 | 1866-07 | Bernadette to Saint-Gildard, Nevers | month verified; day NOT pinned (see dateNote) |
 | 1876-07-01 | Immaculate Conception basilica consecrated; statue crowned | consecration day contested 1 vs 2 July *by the Sanctuary's own two sites* (dateNote) |
@@ -43,9 +43,9 @@ count (as of 2025). Four churches were built at the grotto between 1866 and
 | 1883 | Medical Bureau founded | verified (Sanctuary site) |
 | 1885 | Hospitality of Our Lady of Lourdes founded | verified (Sanctuary site) |
 | 1901-10-06 | Rosary Basilica consecrated (first stone 16 July 1883) | verified (Sanctuary site) |
-| 1907 | memorial inserted into the Roman calendar — a liturgical concession | year verified (Vatican City State); no day, no pope named in an official source |
+| 1907-11-13 | feast of 11 February extended to the universal Church by Pius X — a liturgical concession | verified: decree *Urbis et Orbis*, *Acta Sanctae Sedis* 40, pp. 747–748 |
 | 1907–1913 | 33 of the 72 recognitions fall in these years, 20 in 1908 | verified by counting the Sanctuary's own list |
-| 1925-06-14 | beatification | date NOT yet verified against a Holy See document |
+| 1925-06-14 | beatification | verified: apostolic letter, *AAS* 17 (1925), pp. 296–300 |
 | 1933-12-08 | canonization by Pius XI, deliberately on the Immaculate Conception feast | verified |
 | 1954 | International Medical Committee of Lourdes (CMIL) created (1947 antecedent) | verified (Sanctuary site) |
 | 1958-03-25 | Basilica of Saint Pius X consecrated, centenary year | verified (Sanctuary site) |
@@ -65,10 +65,11 @@ This repo was already the family's worked example and the widening extended it
 rather than diluting it. Concretely, after core#71 the dataset carries **five**
 cure events and every one of them is a Church act or an attributed count:
 
-- `1862-01-18` — the first **seven** recognitions, in the approval decree
-  itself. Filed as a separate event from the apparition judgment on purpose:
-  one document, two different kinds of act, and running them together is the
-  exact confusion the dataset exists to prevent.
+- `1862-01-18` — the first **seven** recognitions, dated to the day of
+  the approval decree. The Sanctuary says "on that same day he declared by
+  Decree" that seven cures were miraculous; whether that is the same document is
+  NOT settled. Lasserre's English text of the letter is abridged and names none
+  of the seven. The Sanctuary sells a full French transcription: check it there.
 - `1907–1913` — the jubilee **wave**: 33 of the 72 recognitions, 20 of them in
   1908, five on 6 June 1908 alone, then a 33-year gap to 20 May 1946. An
   aggregate, and it is attributed to the Sanctuary's published list, which is
@@ -105,8 +106,8 @@ to flatten:
   precisely because the whole significance of the 25 March statement hangs on
   that four-year gap.
 - **Cult acts are not verdicts — and Rome did a great many of them.** The
-  crowning of the statue (decree of 1 February 1876, crowning 3 July) and the
-  extension of the feast of 11 February to the **universal Church** in 1907 are
+  crowning of the statue (crowning 3 July 1876; brief dated 1 February by one newspaper) and the
+  extension of the feast of 11 February to the **universal Church** (decree of 13 November 1907) are
   acts of *cult*: an honour to an image, a devotion permitted and then kept by
   the whole Latin rite. Both are in the chronology, both are worded as
   concessions, and a disambiguation item says so. The 1907 extension is the
@@ -122,10 +123,15 @@ to flatten:
   Pontiff. The case demonstrably reached Rome; what has not been located is an
   answering act. Do not move it back without a source saying the case was never
   referred.
-- **"Pius IX's decree of approval of 1 February 1876" is the coronation
-  decree.** The devotional literature's most-repeated Roman act at Lourdes has
-  a real document behind it, described as something it is not. Keep the
-  identification: it is the cheapest way to stop the claim reappearing.
+- **"Pius IX's decree of approval of 1 February 1876" is PROBABLY the
+  coronation brief.** *La Semaine des Pyrénées* (26 September 2026) dates Pius
+  IX's coronation brief to that day, citing no document. The text has not been
+  located, *Acta Sanctae Sedis* 9 (1876) does not print it, and the Sanctuary
+  archivist's note on the ceremonies does not mention it. Keep the
+  identification, and keep it flagged until the brief is found. The crown was
+  NOT shown to be commissioned by Pius IX: the same paper says a national
+  subscription paid for it. The crowned statue is by Cabuchet, per that paper,
+  not Fabisch's grotto statue.
 - **The Sanctuary's own page on the popes claims no papal approval.** A page
   written to celebrate papal favour, listing what every pope from Pius IX to
   Benedict XVI granted, and it does not assert the one favour the devotional
@@ -137,8 +143,8 @@ to flatten:
 
 ## Known gaps and unverified items (as of the 2026-08-05 core#71 wave)
 
-- **Beatification day (14 June 1925)**: only encyclopedic sources so far;
-  `dateVerified: false` until a Holy See document (AAS 17, 1925) is cited.
+- **~~Beatification day (14 June 1925)~~ CLOSED** by *AAS* 17 (1925), pp. 296–300.
+- **The coronation brief of 1 February 1876**: text not located (see above).
 - **July 1866 chronology** (departure 4 July / arrival 7 July / habit
   29 July): accounts subdivide the month differently; event dated `1866-07`
   with a `dateNote`.
@@ -158,11 +164,12 @@ to flatten:
   Hospitality (1885), the CMIL (1954), the feast (1907) and three further
   recognition acts are now events.
 - **The 1858 closing of the grotto is the weakest new event.** Dated `1858-06`,
-  `dateVerified: false`. The Sanctuary says access was prohibited "from 15th
-  June"; French Wikipedia says the barricading was 7 June and the reopening
-  5 October 1858 on Napoleon III's order. No prefectoral or municipal act, and
-  no archival document, was located for either date — the reopening rests on a
-  tertiary source alone. A French departmental archive would settle it.
+  `dateVerified: false`. French Wikipedia, read
+  closely, gives steps and not a rival date: the prefecture's order arrived 7
+  June and the barriers went up 15 June, which agrees with the Sanctuary.
+  Lasserre prints the mayor's order (8 June) and its revocation (5 October),
+  in translation. The originals, and any act of Napoleon III, have not been
+  seen; a French departmental archive would settle it.
 - **The Sanctuary's list of 72 names no declaring bishop** and, for most cases,
   no date of cure. That is why only four individual recognitions are events
   (1862 ×7 collectively, 2018, 2024, 2025) and the 1907–1913 cluster is

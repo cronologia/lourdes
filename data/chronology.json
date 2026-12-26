@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/lourdes/",
-    "lastUpdated": "2026-08-06",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparitions are recorded as REPORTED events: the dataset states who reported what and when, and what the Church ruled and when, citing the ruling document — it does not assert the supernatural claim as fact. Reported miracles are handled the same way: a cure is a claim, and only two things attached to it are datable — that it was REPORTED, and any RECOGNITION ACT by which a bishop declared it miraculous. No entry here says a cure happened; the Medical Bureau (1883) and the International Medical Committee (1954) can find a cure unexplained but declare no miracle, counts are attributed to whoever publishes them (the Sanctuary says 72 as of 2025, while an older page of its own site still says 70, and both are kept), and recognized cures earn no rung on the approval ladder, which records judgments on the apparitions alone. The chronology also carries what came before 1858 and the institutional history after it — the basilicas, the pilgrimage bodies, Bernadette's years at Nevers. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark, and where sources disagree — including where the Sanctuary disagrees with itself — the disagreement is recorded rather than resolved. Corrections against primary sources are welcome.",
     "vizChips": [
       {
@@ -43,8 +43,8 @@
         "when": "1862 to the present",
         "who": "The Holy See",
         "status": "not-found",
-        "outcome": "No Roman act judging the apparitions has been located. Rome acted about Lourdes repeatedly, and generously — the next rung is the list — but the acts located here are liturgical, indulgential, honorific, or about Bernadette. Bernadette's beatification (1925) and canonization (1933) judge her and not the grotto: the Sanctuary says she was canonized \"not for having been chosen for the Apparitions, but for the way in which she responded to that grace\". Pius XII's centenary encyclical of 1957 still credits the judgment to the diocese, describing her testimony as \"wisely put to the test by episcopal authority and approved as early as 1862\". Ninety-five years after the decree, in a document devoted to Lourdes, the pope names the bishop's act as the recognition and no Roman one.",
-        "noDocument": "Searched for a Roman act judging the apparitions themselves; none was found. Searched: vatican.va, by domain-restricted search and through the Holy See's own document indices, which return for Lourdes the 1957 encyclical, the homilies and addresses of the papal visits, and the 2007 indulgence decree — none of them a judgment on the apparitions; and the Acta Apostolicae Sedis archive on vatican.va, whose series begins only in 1909, after both the 1862 decree and the 1907 extension of the feast, and whose located Lourdes material concerns Bernadette's cause rather than the grotto. No page-by-page sweep of every AAS volume was made, so this is an absence in the indices consulted, not a proof from the whole series. Two further controls, both from sources that would have every reason to say otherwise. The Sanctuary's own page on the popes of Lourdes recounts what each pope granted — prayers, indulgences, a cause, an encyclical, four pilgrimages — and nowhere says a pope approved or recognised the apparitions. And the \"decree of approval by Pius IX of 1 February 1876\" that circulates in the devotional literature has a document behind it after all, but not that one: 1 February 1876 is the date of the decree of CANONICAL CORONATION of the image, executed at Lourdes on 3 July that year. The date is real and the description is not, which is how a coronation becomes an approval in retelling. The status is \"no record found\" and NOT \"the case did not reach this step\", and the change matters: Bishop Laurence closed his 1862 decree by submitting it upward — \"We humbly submit our judgment to the judgment of the Supreme Pontiff, who is charged with governing the universal Church\" — so the case demonstrably did reach Rome. What has not been located is an answering act. Should one be produced, this rung changes.",
+        "outcome": "No Roman act judging the apparitions has been located. Rome acted about Lourdes repeatedly, and generously — the next rung is the list — but the acts located here are liturgical, indulgential, honorific, or about Bernadette. Bernadette's beatification (1925) and canonization (1933) judge her and not the grotto: the Sanctuary says she was canonized \"not for having been chosen for the Apparitions, but for the way in which she responded to that grace\". Pius XII's centenary encyclical of 1957 still credits the judgment to the diocese, describing her testimony as \"wisely put to the test by episcopal authority and approved as early as 1862\". Ninety-five years after the decree, in a document devoted to Lourdes, the pope names the bishop's act as the recognition and no Roman one. The strongest Roman wording located is in the preamble of the 1907 decree extending the feast, which says that the name of Lourdes spread \"e celeberrimis ipsius Deiparae apparitionibus\" — from the most celebrated apparitions of the Mother of God herself — which \"evenerunt\" (took place) near the town. That is how the decree introduces the feast; what it decides is that the feast be kept. It takes the apparitions as given and does not examine or judge them.",
+        "noDocument": "Searched for a Roman act judging the apparitions themselves; none was found. Searched: vatican.va, by domain-restricted search and through the Holy See's own document indices, which return for Lourdes the 1957 encyclical, the homilies and addresses of the papal visits, and the 2007 indulgence decree — none of them a judgment on the apparitions; the Acta Apostolicae Sedis archive on vatican.va, whose series begins in 1909 and whose located Lourdes material concerns Bernadette's cause rather than the grotto; and, in the earlier series Acta Sanctae Sedis, also online there, a text search of two volumes: 9 (1876), where no act on the apparitions or the coronation was found, and 40 (1907), which prints the decree extending the feast. The other volumes of either series were not swept page by page, so this is an absence in what was consulted, not a proof from the whole series. Two further controls, both from sources that would have every reason to say otherwise. The Sanctuary's own page on the popes of Lourdes recounts what each pope granted — prayers, indulgences, a cause, an encyclical, the papal visits of 1983, 2004 and 2008 — and nowhere says a pope approved or recognised the apparitions. And the \"decree of approval by Pius IX of 1 February 1876\" that circulates in the devotional literature appears to be something else: a regional newspaper, La Semaine des Pyrénées (26 September 2026), gives 1 February 1876 as the date of a brief of Pius IX ordering the CORONATION of the statue, which was carried out at Lourdes on 3 July that year. The text of that brief has not been located, so its date is unverified here, and matching it to the supposed approval is this page's reading. The status is \"no record found\" and NOT \"the case did not reach this step\", and the change matters: Bishop Laurence closed his 1862 decree by submitting it upward — \"We humbly submit our judgment to the judgment of the Supreme Pontiff, who is charged with governing the universal Church\" — so the case demonstrably did reach Rome. What has not been located is an answering act. Should one be produced, this rung changes.",
         "sources": [
           "vatican-pelerinage-lourdes",
           "vaticanstate-lourdes-feast",
@@ -53,21 +53,27 @@
           "lourdes-recognition",
           "lourdes-bernadette",
           "lourdes-pilgrim-popes",
-          "lourdes-crowning-150"
+          "ass-40-1907",
+          "ass-09-1876",
+          "semaine-couronne-2026",
+          "lourdes-consecration-note"
         ]
       },
       {
         "label": "Rome — the cult, the calendar and the shrine (not the apparitions)",
-        "when": "1876 · 1890–1892 · 1907 · 1957 · 2007",
+        "when": "1876 · 1892 · 1907 · 1957 · 2007",
         "who": "Pius IX, Leo XIII, Pius X, Pius XII, and the Apostolic Penitentiary",
         "status": "adjacent",
-        "outcome": "Rome went further for Lourdes than for any other case in this family, and never once on the question. Pius IX decreed the canonical coronation of the image on 1 February 1876 and commissioned the crown itself from the Paris goldsmith Mellerio; the upper church was consecrated that July. Leo XIII approved prayers and indulgences attached to the shrine, and granted the feast of 11 February with a proper Office and Mass, \"In apparitione Beatae Mariae Virginis Immaculatae\", to the diocese of Tarbes around 1890–1892. Then in 1907 the feast was extended to the UNIVERSAL CHURCH — attributed to Pius X, and the heaviest Roman act in any of these chronologies: a liturgical commemoration of a reported apparition, kept by the whole Latin rite, every year. Pius XII devoted an encyclical to the shrine for the centenary (Le Pèlerinage de Lourdes, 2 July 1957), and the Apostolic Penitentiary granted indulgences for the 150th anniversary on 21 November 2007. Every one of these presupposes the devotion and none adjudicates the event. A feast in the universal calendar is the Church permitting and then universalising a cult; it is not a finding of fact, which is why the same 1957 encyclical that celebrates the shrine still points at the bishop of Tarbes for the recognition. The rung is marked as an act on a related matter for that reason — and a reader who thinks the 1907 extension must amount to approval should notice that the Sanctuary, which would say so if it could, does not.",
+        "outcome": "Rome went further for Lourdes than for any other case in this family, and never once on the question. Pius IX had a statue of Our Lady of Lourdes crowned: his nuncio, Archbishop Meglia, performed the crowning in his name on 3 July 1876, one or two days after the consecration of the upper church (the Sanctuary's pages differ on that day). A regional newspaper dates the brief ordering it to 1 February 1876; the text has not been located, so that date is unverified. Leo XIII approved prayers and indulgences attached to the shrine, and granted the feast of 11 February with a proper Office and Mass, \"In apparitione Beatae Mariae Virginis Immaculatae\", in 1892 by Pius XII's dating — to the churches and religious families that asked for it, as the 1907 decree puts it. Then, by a decree of 13 November 1907, Pius X extended the feast to the UNIVERSAL CHURCH — the heaviest Roman act in any of these chronologies: a liturgical commemoration of a reported apparition, kept by the whole Latin rite, every year. Pius XII devoted an encyclical to the shrine for the centenary (Le Pèlerinage de Lourdes, 2 July 1957), and the Apostolic Penitentiary granted indulgences for the 150th anniversary on 21 November 2007. Every one of these presupposes the devotion and none adjudicates the event. A feast in the universal calendar is the Church permitting and then universalising a cult; it is not a finding of fact, which is why the same 1957 encyclical that celebrates the shrine still points at the bishop of Tarbes for the recognition. The rung is marked as an act on a related matter for that reason — and a reader who thinks the 1907 extension must amount to approval should notice that the Sanctuary, which would say so if it could, does not.",
         "sources": [
+          "ass-40-1907",
           "vaticanstate-lourdes-feast",
           "vatican-pelerinage-lourdes",
           "vatican-penitentiary-lourdes-2007",
           "lourdes-pilgrim-popes",
           "lourdes-crowning-150",
+          "lourdes-consecration-note",
+          "semaine-couronne-2026",
           "lourdes-3-basilicas"
         ]
       }
@@ -100,7 +106,7 @@
     },
     {
       "label": "Recognized cures",
-      "value": "72 cures recognized as miraculous by the Church, according to the Sanctuary of Lourdes (as of 2025; the most recent it lists is Antonia Raco, proclaimed by the Bishop of Tursi-Lagonegro on 16 April 2025). Each recognition is a diocesan bishop's declaration after medical review, and the recognitions — not the cures — are what this chronology dates. The Sanctuary's list bunches them: seven on 18 January 1862 in the approval decree itself, thirty-three between 1907 and 1913, then nothing for thirty-three years. An older page of the Sanctuary's own site still states 70 — the count is attributed to the Sanctuary, never asserted by this site, and the disagreement is left standing.",
+      "value": "72 cures recognized as miraculous by the Church, according to the Sanctuary of Lourdes (as of 2025; the most recent it lists is Antonia Raco, proclaimed by the Bishop of Tursi-Lagonegro on 16 April 2025). Each recognition is a diocesan bishop's declaration after medical review, and the recognitions — not the cures — are what this chronology dates. The Sanctuary's list bunches them: seven on 18 January 1862, the date of the approval decree, thirty-three between 1907 and 1913, then nothing for thirty-three years. An older page of the Sanctuary's own site still states 70 — the count is attributed to the Sanctuary, never asserted by this site, and the disagreement is left standing.",
       "sources": [
         "lourdes-miracles-com",
         "lourdes-miracles-org",
@@ -191,12 +197,13 @@
       "year": 1858,
       "date": "1858-06",
       "dateVerified": false,
-      "dateNote": "Two closure dates are in the sources and neither is preferred: 7 June 1858 (French Wikipedia) and \"from 15th June\" (the Sanctuary's own page, the only official source of the two). The reopening of 5 October 1858 by Napoleon III rests on a tertiary source alone; no official or archival document for it has been located. Dated to the month, and left unverified.",
+      "dateNote": "The sources describe steps, not rival dates: the prefecture's order reached the town hall on 7 June (French Wikipedia), the mayor's closing order is dated 8 June (as printed by Lasserre in English translation), and the barriers went up on 15 June (French Wikipedia), the day from which the Sanctuary says access was prohibited. The event is dated to the month, and left unverified because the original orders have not been seen.",
       "place": "Lourdes, France",
       "title": "The civil authorities close the grotto",
-      "text": "Crowds kept coming to Massabielle after Bernadette reported nothing further from 7 April 1858. By the Sanctuary's own account the authorities prohibited access to the grotto \"from 15th June\", and \"signs, boards, barricades are put up\"; shortly afterwards the bishop of Tarbes went as far as forbidding Catholics to go there, lifting his ban about a fortnight later. The barricade was still standing on 16 July, which is why Bernadette reported the last apparition from the far bank of the Gave. French accounts date the reopening to 5 October 1858, on an order of Napoleon III. The closing and the reopening are CIVIL acts by civil authorities — the same register as the Jacomet interrogation, and not an ecclesiastical judgment of any kind.",
+      "text": "Crowds kept coming to Massabielle after Bernadette reported nothing further from 7 April 1858. On an order from the prefecture, the mayor signed a closing order dated 8 June 1858. By the Sanctuary's own account the authorities prohibited access to the grotto \"from 15th June\", and \"signs, boards, barricades are put up\"; shortly afterwards the bishop of Tarbes went as far as forbidding Catholics to go there, lifting his ban about a fortnight later. The barricade was still standing on 16 July, which is why Bernadette reported the last apparition from the far bank of the Gave. The mayor revoked his order on 5 October 1858, citing only \"the instructions, addressed to him\"; Lasserre and French Wikipedia trace the reopening to Napoleon III, but no document of the emperor's has been located. The closing and the reopening are CIVIL acts by civil authorities — the same register as the Jacomet interrogation, and not an ecclesiastical judgment of any kind.",
       "sources": [
         "lourdes-explain-apparitions",
+        "lasserre-lourdes-1870",
         "wikipedia-fr-apparitions-lourdes"
       ]
     },
@@ -238,11 +245,12 @@
       "date": "1862-01-18",
       "dateVerified": true,
       "place": "Tarbes, France",
-      "title": "The first seven cures recognized — in the approval decree itself",
-      "text": "The Sanctuary's published list of recognized cures dates the first seven to 18 January 1862, the date of Bishop Laurence's decree: Catherine Latapie of Loubajac, Louis Bouriette and Blaisette Cazenave of Lourdes, Henri Busquet and Madeleine Rizan of Nay, Justin Bouhort of Lourdes and Marie Moreau of Tartas. The datable event is the bishop's act of recognition; the list and the count are the Sanctuary's, and this site asserts nothing about the cures themselves. That the judgment on the apparitions and the first cure recognitions arrive in one document is exactly why the two are easily run together — they are kept apart here, and recognized cures earn no rung on the approval ladder, which records judgments on the apparitions alone.",
+      "title": "The first seven recognized cures, dated to the day of the approval decree",
+      "text": "The Sanctuary's published list of recognized cures dates the first seven to 18 January 1862, the date of Bishop Laurence's decree: Catherine Latapie of Loubajac, Louis Bouriette and Blaisette Cazenave of Lourdes, Henri Busquet and Madeleine Rizan of Nay, Justin Bouhort of Lourdes and Marie Moreau of Tartas. The datable event is the bishop's act of recognition; the list and the count are the Sanctuary's, and this site asserts nothing about the cures themselves. The Sanctuary's Medical Bureau page says that on that same day the bishop \"declared by Decree that seven cures\" were miraculous. Whether that was in the pastoral letter that judged the apparitions or in a separate text is not settled here: the letter as Lasserre prints it, in English translation and abridged, argues from miraculous cures in general and gives neither the seven names nor the number, and the full French text has not been read. The two kinds of act are kept apart here, and recognized cures earn no rung on the approval ladder, which records judgments on the apparitions alone.",
       "sources": [
         "lourdes-miraculous-healings",
-        "lourdes-recognition"
+        "lourdes-medical-bureau",
+        "lasserre-lourdes-1870"
       ]
     },
     {
@@ -275,15 +283,17 @@
       "year": 1876,
       "date": "1876-07-01",
       "dateVerified": true,
-      "dateNote": "The Sanctuary's two websites give different days for the consecration: lourdes-france.org states 1 July 1876, while lourdes-france.com keeps 2 July as the basilica's dedication anniversary. Both are recorded; neither is preferred. The event is filed under 1 July.",
+      "dateNote": "The Sanctuary's two websites give different days for the consecration: lourdes-france.org states 1 July 1876, while lourdes-france.com keeps 2 July as the basilica's dedication anniversary. A note by the Sanctuary's archivist also gives Sunday 2 July, with the relics for the altars sealed the evening before. Both days are recorded; neither is preferred. The event is filed under 1 July.",
       "place": "Lourdes, France",
       "title": "Consecration of the Basilica of the Immaculate Conception; the statue crowned",
-      "text": "The upper church begun in 1866 above the crypt, blessed on 15 August 1871, is consecrated in July 1876. The statue of Our Lady of Lourdes — carved by Joseph-Hugues Fabisch and inaugurated at the grotto on 4 April 1864 — is crowned with a golden crown commissioned by Pius IX from the Paris goldsmith Mellerio, under a decree of canonical coronation dated 1 February 1876; the crowning itself was performed at Lourdes on 3 July. That date is worth holding on to: the \"decree of approval of the apparitions by Pius IX, 1 February 1876\" repeated across the devotional literature is this decree, described as something it is not. A crowning honours an image and confers nothing on the reported apparitions: the diocesan decree of 1862 remains the only act that judged them.",
+      "text": "The upper church begun in 1866 above the crypt, blessed on 15 August 1871, is consecrated in July 1876. On 3 July the nuncio, Archbishop Meglia, crowns a statue of Our Lady of Lourdes in the pope's name, during a Mass on the esplanade. The gold crown was made by the goldsmith Mellerio. A regional newspaper, La Semaine des Pyrénées, names the sculptor of the crowned statue as Cabuchet — so not the grotto statue, which is by Joseph-Hugues Fabisch and was inaugurated on 4 April 1864 — and says the crown was paid for by a national subscription. It dates Pius IX's brief ordering the coronation to 1 February 1876; the text of the brief has not been located, so that date is unverified. It is the same date as the \"decree of approval of the apparitions by Pius IX\" repeated across the devotional literature, which is probably this brief described as something it is not. A crowning honours an image and confers nothing on the reported apparitions: the diocesan decree of 1862 remains the only act that judged them.",
       "sources": [
         "lourdes-3-basilicas",
         "lourdes-rosary-dedication",
+        "lourdes-consecration-note",
         "lourdes-crowning-150",
-        "lourdes-pilgrim-popes"
+        "semaine-couronne-2026",
+        "wikipedia-fr-apparitions-lourdes"
       ]
     },
     {
@@ -335,14 +345,14 @@
     },
     {
       "year": 1907,
-      "date": "1907",
+      "date": "1907-11-13",
       "dateVerified": true,
-      "dateNote": "The Vatican City State's page dates the insertion to 1907 and names neither a pope nor a day. Devotional sources attribute the extension to Pius X and some give a day; no Holy See document fixing one has been located, so only the year is recorded.",
+      "dateNote": "This is the date of the decree. It orders the feast kept from the following year, 1908, the fiftieth anniversary of the reported apparitions.",
       "place": "Rome",
       "title": "The feast of 11 February extended to the universal Church",
-      "text": "The liturgical memorial of the apparitions is extended in 1907 to the whole Latin Church, universalising the feast with its proper Office and Mass \"In apparitione Beatae Mariae Virginis Immaculatae\" that Leo XIII had granted to the diocese of Tarbes around 1890–1892. This is the furthest Rome has gone for any reported apparition in these chronologies: not an indulgence, not a crown, but a day the entire rite keeps. It is still a concession of cult — the Church permitting a devotion and then extending it — and not a judgment that the apparitions occurred, which is why the approval ladder files it as an act on a related matter and why Pius XII, writing on Lourdes half a century later, still credits the recognition to the bishop of Tarbes.",
+      "text": "By the decree Urbis et Orbis of 13 November 1907, the Sacred Congregation of Rites records that Pius X, at the request of many cardinals and bishops led by the bishop of Tarbes, extends the feast of the Apparition of the Immaculate Virgin Mary to the universal Church, to be kept every year on 11 February. The decree says that Leo XIII had granted the feast only to the churches and religious families that asked for it, and that many dioceses already kept it; Pius XII's encyclical of 1957 dates Leo XIII's grant of the proper Office and Mass, \"In apparitione Beatae Mariae Virginis Immaculatae\", to 1892. This is the furthest Rome has gone for any reported apparition in these chronologies: not an indulgence, not a crown, but a day the entire rite keeps. It is still a concession of cult — the Church permitting a devotion and then extending it — and not a judgment that the apparitions occurred, which is why the approval ladder files it as an act on a related matter and why Pius XII, writing on Lourdes half a century later, still credits the recognition to the bishop of Tarbes.",
       "sources": [
-        "vaticanstate-lourdes-feast",
+        "ass-40-1907",
         "vatican-pelerinage-lourdes"
       ]
     },
@@ -352,7 +362,7 @@
       "dateVerified": true,
       "place": "Lourdes, France",
       "title": "The jubilee wave of cure recognitions (a count attributed to the Sanctuary)",
-      "text": "Thirty-three of the seventy-two cures on the Sanctuary's published list carry a recognition date between 4 February 1907 and 18 October 1913 — the years around the fiftieth anniversary of the apparitions — and twenty of those fall in 1908 alone, five of them on a single day, 6 June 1908. No recognition is then listed for thirty-three years, until 20 May 1946. What is recorded here is the shape of the Sanctuary's own list of Church acts, attributed to the Sanctuary; nothing is claimed about the cures, and the list gives for each case only the person, the town and the date of recognition — not the declaring bishop, and for most not the date of the cure.",
+      "text": "Thirty-three of the seventy-two cures on the Sanctuary's published list carry a recognition date between 11 February 1907 and 18 October 1913 — the years around the fiftieth anniversary of the apparitions — and twenty of those fall in 1908 alone, five of them on a single day, 6 June 1908. No recognition is then listed for thirty-three years, until 20 May 1946. What is recorded here is the shape of the Sanctuary's own list of Church acts, attributed to the Sanctuary; nothing is claimed about the cures, and the list gives for each case only the person, the town and the date of recognition — not the declaring bishop, and for most not the date of the cure.",
       "sources": [
         "lourdes-miraculous-healings"
       ]
@@ -360,13 +370,13 @@
     {
       "year": 1925,
       "date": "1925-06-14",
-      "dateVerified": false,
-      "dateNote": "The 14 June 1925 date is given by the Wikipedia biography and devotional sources; neither the Sanctuary's Bernadette page nor Britannica states the beatification day. Not yet verified against a Holy See document.",
+      "dateVerified": true,
       "place": "Rome",
       "title": "Beatification of Bernadette Soubirous",
-      "text": "Pius XI beatifies Bernadette in Rome, an intermediate step of the cause opened in 1908. The beatification concerns Bernadette's own life and virtues — canonization causes judge the person, not the apparition.",
+      "text": "Pius XI beatifies Bernadette in Rome, by an apostolic letter dated 14 June 1925. The Sanctuary says the process began in 1907; the letter records that Pius X signed the introduction of the cause in Rome on 13 August 1913. The beatification concerns Bernadette's own life and virtues — canonization causes judge the person, not the apparition.",
       "sources": [
-        "wikipedia-bernadette"
+        "aas-17-1925",
+        "lourdes-humble-messenger"
       ]
     },
     {
@@ -481,7 +491,7 @@
       "role": "Pope (1922–1939). Beatified Bernadette in 1925 and canonized her on 8 December 1933, the feast of the Immaculate Conception.",
       "sources": [
         "britannica-bernadette",
-        "wikipedia-bernadette"
+        "aas-17-1925"
       ]
     }
   ],
@@ -539,7 +549,7 @@
     "items": [
       {
         "title": "Approved for pilgrimage is not the same as approved as an apparition — and that is the Church's rule, not this page's",
-        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and art. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which art. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder says so in his own words and marks the rung favourable — Lourdes 1862 and La Salette 1851 are quoted verbatim, Fátima 1930 is cited to its pastoral letter. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
+        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and no. 23 of its Part I makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which no. 17 of the same part defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder on that apparition's page gives the ruling in the bishop's own words. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
         "sources": [
           "ddf-norms-2024"
         ]
@@ -576,10 +586,11 @@
       },
       {
         "title": "Crowning a statue, and a feast day, are not verdicts",
-        "text": "The statue at the grotto was crowned in 1876 with a crown commissioned by Pius IX, and the memorial of the apparitions entered the Roman calendar in 1907. Both are acts of cult — an honour paid to an image, a devotion permitted and then universalised — and neither says anything about whether the apparitions happened. The only act that judged them is the bishop of Tarbes' decree of 18 January 1862; Pius XII's centenary encyclical of 1957 still credits the recognition to the diocese.",
+        "text": "A statue of Our Lady of Lourdes was crowned in the name of Pius IX in 1876, and the memorial of the apparitions entered the Roman calendar in 1907. Both are acts of cult — an honour paid to an image, a devotion permitted and then universalised — and neither says anything about whether the apparitions happened. The only act that judged them is the bishop of Tarbes' decree of 18 January 1862; Pius XII's centenary encyclical of 1957 still credits the recognition to the diocese.",
         "sources": [
           "lourdes-crowning-150",
-          "vaticanstate-lourdes-feast",
+          "lourdes-consecration-note",
+          "ass-40-1907",
           "vatican-pelerinage-lourdes"
         ]
       }
@@ -645,9 +656,10 @@
     {
       "id": "vatican-ineffabilis",
       "title": "Ineffabilis Deus — Apostolic Constitution of Pius IX (8 December 1854)",
-      "url": "https://www.vatican.va/content/pius-ix/en/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
+      "url": "https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html",
       "publisher": "Holy See (vatican.va)",
-      "type": "official"
+      "type": "official",
+      "publisherNote": "Holy See — the full text in Italian; the English page on the same site carries only the title"
     },
     {
       "id": "britannica-bernadette",
@@ -662,7 +674,7 @@
       "title": "Bernadette Soubirous",
       "url": "https://en.wikipedia.org/wiki/Bernadette_Soubirous",
       "publisher": "Wikipedia",
-      "publisherNote": "crowd-sourced encyclopedia — used only for uncontested biographical details (postulant's habit 29 July 1866; beatification 14 June 1925), flagged where it is the sole source",
+      "publisherNote": "crowd-sourced encyclopedia — used only for uncontested biographical details (postulant's habit 29 July 1866), flagged where it is the sole source",
       "type": "encyclopedia"
     },
     {
@@ -678,7 +690,7 @@
       "title": "11 February: Our Lady of Lourdes",
       "url": "https://www.vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1478-11-february-our-lady-of-lourdes.html",
       "publisher": "Vatican City State",
-      "publisherNote": "official Vatican City State page — quotes the Bishop of Tarbes' judgment of 18 January 1862 as the recognition and dates the insertion of the liturgical memorial into the Roman calendar to 1907, naming no Roman act on authenticity",
+      "publisherNote": "official Vatican City State page — quotes the Bishop of Tarbes' judgment of 18 January 1862 as the recognition and dates the insertion of the liturgical memorial into the Roman calendar to 1907, naming no Roman act on authenticity. The live page returned HTTP 404 on 26 December 2026; use the archived copy",
       "type": "official"
     },
     {
@@ -694,7 +706,7 @@
       "title": "Acta Apostolicae Sedis — archive of volumes",
       "url": "https://www.vatican.va/archive/aas/index_sp.htm",
       "publisher": "Holy See (vatican.va)",
-      "publisherNote": "official gazette of the Holy See — cited for what a search of it can and cannot establish: the series begins in 1909, after the 1862 diocesan decree and the 1907 calendar insertion, so the acts at issue here would fall in the earlier Acta Sanctae Sedis series",
+      "publisherNote": "official gazette of the Holy See — cited for what a search of it can and cannot establish: the series begins in 1909, after the 1862 diocesan decree and the 1907 calendar insertion, so Roman acts before that date belong to the earlier series, Acta Sanctae Sedis, which is also online",
       "type": "index"
     },
     {
@@ -710,7 +722,7 @@
       "title": "Apparitions mariales de Lourdes",
       "url": "https://fr.wikipedia.org/wiki/Apparitions_mariales_de_Lourdes",
       "publisher": "Wikipédia (FR)",
-      "publisherNote": "crowd-sourced encyclopedia — cited only for the civil side of 1858, where no official source was reachable: the barricading of the grotto (which it dates 7 June, against the Sanctuary's 15 June) and the reopening ordered by Napoleon III on 5 October 1858. Flagged as the sole source for both, and the event carries an unverified date",
+      "publisherNote": "crowd-sourced encyclopedia — cited for the civil side of 1858 (the prefecture's order reaching the town hall on 7 June, the barriers installed on 15 June, the reopening of 5 October, which it credits in one place to Napoleon III and in another to the local authorities) and for the grotto statue by Fabisch, inaugurated on 4 April 1864",
       "type": "encyclopedia"
     },
     {
@@ -808,6 +820,62 @@
       "publisher": "Dicastery for the Doctrine of the Faith, Holy See",
       "publisherNote": "The Church's current procedure for judging reported apparitions, in force since 19 May 2024; its art. 27 entirely replaces the norms of 25 February 1978. Read in full for this dataset. Cited here for the rule it states rather than for anything it decides about this case: it is not applied retroactively, and no case in this chronology was judged under it.",
       "type": "official"
+    },
+    {
+      "id": "ass-40-1907",
+      "title": "Acta Sanctae Sedis, vol. 40 (1907) — decree Urbis et Orbis of 13 November 1907, pp. 747–748",
+      "url": "https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf",
+      "publisher": "Holy See (vatican.va)",
+      "publisherNote": "Latin — the Sacred Congregation of Rites' decree extending the feast of 11 February to the universal Church; names Pius X and the day. Read in full. A large scanned volume with machine-read text",
+      "type": "official"
+    },
+    {
+      "id": "ass-09-1876",
+      "title": "Acta Sanctae Sedis, vol. 9 (1876)",
+      "url": "https://www.vatican.va/archive/ass/documents/ASS-09-1876-ocr.pdf",
+      "publisher": "Holy See (vatican.va)",
+      "publisherNote": "Latin — cited only for a search: the machine-read text was searched for Lourdes and for coronations, and nothing on the 1876 crowning was found. The one Lourdes item located is a brief on indulgences for a women's association",
+      "type": "official"
+    },
+    {
+      "id": "aas-17-1925",
+      "title": "Acta Apostolicae Sedis, vol. 17 (1925) — apostolic letter beatifying Maria Bernarda Soubirous, 14 June 1925, pp. 296–300",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-17-1925-ocr.pdf",
+      "publisher": "Holy See (vatican.va)",
+      "publisherNote": "Latin — Pius XI's letter granting that Bernadette be called Blessed; it also records the introduction of the cause under Pius X on 13 August 1913",
+      "type": "official"
+    },
+    {
+      "id": "lourdes-humble-messenger",
+      "title": "Bernadette Soubirous, a humble messenger",
+      "url": "https://www.lourdes-france.com/en/bernadette-soubirous-a-humble-messenger/",
+      "publisher": "Sanctuary of Our Lady of Lourdes",
+      "publisherNote": "official site — says the process for Bernadette's beatification and canonization began in 1907",
+      "type": "official"
+    },
+    {
+      "id": "lourdes-consecration-note",
+      "title": "Note sur la Consécration de la basilique de l'Immaculée Conception",
+      "url": "https://www.lourdes-france.com/wp-content/uploads/2023/06/Consecration-Immaculee-Conceptionv2.pdf",
+      "publisher": "Sanctuary of Our Lady of Lourdes",
+      "publisherNote": "official site, in French — a note by the head of the Sanctuary's archives, drawn from the order of ceremonies and the July 1876 issue of its Annales: consecration on Sunday 2 July 1876, crowning by the nuncio Meglia in the pope's name on 3 July. It mentions no brief for the coronation",
+      "type": "official"
+    },
+    {
+      "id": "semaine-couronne-2026",
+      "title": "Lourdes – La « Couronne de France » : un trésor historique à voir ce week-end",
+      "url": "https://www.lasemainedespyrenees.fr/lourdes-la-couronne-de-france-un-tresor-historique-a-voir-ce-week-end/",
+      "publisher": "La Semaine des Pyrénées",
+      "publisherNote": "regional newspaper, 26 September 2026 — the only source opened that dates Pius IX's brief on the coronation to 1 February 1876; it cites no document for it. Also names Cabuchet as sculptor of the crowned statue and says the crown was paid for by national subscription",
+      "type": "news"
+    },
+    {
+      "id": "lasserre-lourdes-1870",
+      "title": "Our Lady of Lourdes, by Henri Lasserre (English translation, 1870)",
+      "url": "https://archive.org/details/ourladyoflourdes00lassuoft",
+      "publisher": "Internet Archive",
+      "publisherNote": "a devoted supporter's account, in English translation — cited for the documents it prints: the mayor's closing order of 8 June 1858, its revocation of 5 October 1858, and the bishop's pastoral letter of 18 January 1862, which it abridges",
+      "type": "book"
     }
   ]
 }

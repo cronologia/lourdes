@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://eglise.catholique.fr/actualites/452640-70e-miracle-de-lourdes-officiellement-reconnu-leveque-de-beauvais/": {
       "refId": "eglise-catholique-moriau",
@@ -43,6 +43,12 @@
       "archiveUrl": "https://web.archive.org/web/20260218022317/https://www.lourdes-france.com/en/antonietta-raco-72nd-lourdes-miracle/",
       "timestamp": "20260218022317",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.lourdes-france.com/en/bernadette-soubirous-a-humble-messenger/": {
+      "refId": "lourdes-humble-messenger",
+      "archiveUrl": "https://web.archive.org/web/20261224063605/https://www.lourdes-france.com/en/bernadette-soubirous-a-humble-messenger/",
+      "timestamp": "20261224063605",
+      "checkedAt": "2026-12-26"
     },
     "https://www.lourdes-france.com/en/bernadette-soubirous/": {
       "refId": "lourdes-bernadette",
@@ -98,6 +104,12 @@
       "timestamp": "20260312115105",
       "checkedAt": "2026-08-10"
     },
+    "https://www.lourdes-france.com/wp-content/uploads/2023/06/Consecration-Immaculee-Conceptionv2.pdf": {
+      "refId": "lourdes-consecration-note",
+      "archiveUrl": "https://web.archive.org/web/20251210092053/https://www.lourdes-france.com/wp-content/uploads/2023/06/Consecration-Immaculee-Conceptionv2.pdf",
+      "timestamp": "20251210092053",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.lourdes-france.org/en/150-ans-du-couronnement-de-la-vierge-marie-a-lourdes/": {
       "refId": "lourdes-crowning-150",
       "archiveUrl": "https://web.archive.org/web/20260607175746/https://www.lourdes-france.org/en/150-ans-du-couronnement-de-la-vierge-marie-a-lourdes/",
@@ -139,6 +151,18 @@
       "archiveUrl": "https://web.archive.org/web/20260725154604/https://www.vatican.va/archive/aas/index_sp.htm",
       "timestamp": "20260725154604",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/archive/ass/documents/ASS-09-1876-ocr.pdf": {
+      "refId": "ass-09-1876",
+      "archiveUrl": "https://web.archive.org/web/20260811141810/https://www.vatican.va/archive/ass/documents/ASS-09-1876-ocr.pdf",
+      "timestamp": "20260811141810",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf": {
+      "refId": "ass-40-1907",
+      "archiveUrl": "https://web.archive.org/web/20260901204453/https://www.vatican.va/archive/ass/documents/ASS-40-1907-ocr.pdf",
+      "timestamp": "20260901204453",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/content/pius-ix/en/documents/18541208-costituzione-apostolica-ineffabilis-deus.html": {
       "refId": "vatican-ineffabilis",
