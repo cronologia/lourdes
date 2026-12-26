@@ -127,6 +127,7 @@
   ],
   "events": [
     {
+      "id": "pius-ix-defines-the-dogma-of-the-immaculate",
       "year": 1854,
       "date": "1854-12-08",
       "dateVerified": true,
@@ -138,6 +139,7 @@
       ]
     },
     {
+      "id": "first-reported-apparition-at-the-massabielle",
       "year": 1858,
       "date": "1858-02-11",
       "dateVerified": true,
@@ -149,6 +151,7 @@
       ]
     },
     {
+      "id": "police-commissioner-jacomet-interrogates",
       "year": 1858,
       "date": "1858-02-21",
       "dateVerified": true,
@@ -160,6 +163,7 @@
       ]
     },
     {
+      "id": "discovery-of-the-spring",
       "year": 1858,
       "date": "1858-02-25",
       "dateVerified": true,
@@ -171,6 +175,7 @@
       ]
     },
     {
+      "id": "request-for-processions-and-a-chapel",
       "year": 1858,
       "date": "1858-03-02",
       "dateVerified": true,
@@ -182,6 +187,7 @@
       ]
     },
     {
+      "id": "que-soy-era-immaculada-concepciou",
       "year": 1858,
       "date": "1858-03-25",
       "dateVerified": true,
@@ -194,6 +200,7 @@
       ]
     },
     {
+      "id": "civil-authorities-close-the-grotto",
       "year": 1858,
       "date": "1858-06",
       "dateVerified": false,
@@ -208,6 +215,7 @@
       ]
     },
     {
+      "id": "eighteenth-and-final-reported-apparition",
       "year": 1858,
       "date": "1858-07-16",
       "dateVerified": true,
@@ -219,6 +227,7 @@
       ]
     },
     {
+      "id": "bishop-laurence-opens-the-episcopal-commission",
       "year": 1858,
       "date": "1858-07-28",
       "dateVerified": true,
@@ -230,6 +239,7 @@
       ]
     },
     {
+      "id": "decree-of-bishop-laurence-recognizing",
       "year": 1862,
       "date": "1862-01-18",
       "dateVerified": true,
@@ -241,6 +251,7 @@
       ]
     },
     {
+      "id": "first-seven-recognized-cures",
       "year": 1862,
       "date": "1862-01-18",
       "dateVerified": true,
@@ -254,6 +265,7 @@
       ]
     },
     {
+      "id": "crypt-the-first-church-built-at-the-grotto",
       "year": 1866,
       "date": "1866-05-19",
       "dateVerified": true,
@@ -266,6 +278,7 @@
       ]
     },
     {
+      "id": "bernadette-leaves-lourdes-for-the-convent",
       "year": 1866,
       "date": "1866-07",
       "dateVerified": false,
@@ -280,6 +293,7 @@
       ]
     },
     {
+      "id": "consecration-of-the-basilica-of-the-immaculate",
       "year": 1876,
       "date": "1876-07-01",
       "dateVerified": true,
@@ -297,6 +311,7 @@
       ]
     },
     {
+      "id": "death-of-bernadette-soubirous",
       "year": 1879,
       "date": "1879-04-16",
       "dateVerified": true,
@@ -309,6 +324,7 @@
       ]
     },
     {
+      "id": "foundation-of-the-medical-bureau",
       "year": 1883,
       "date": "1883",
       "dateVerified": true,
@@ -321,6 +337,7 @@
       ]
     },
     {
+      "id": "foundation-of-the-hospitality-of-our-lady",
       "year": 1885,
       "date": "1885",
       "dateVerified": true,
@@ -332,6 +349,7 @@
       ]
     },
     {
+      "id": "consecration-of-the-rosary-basilica",
       "year": 1901,
       "date": "1901-10-06",
       "dateVerified": true,
@@ -344,6 +362,7 @@
       ]
     },
     {
+      "id": "feast-of-11-february-extended-to-the-universal",
       "year": 1907,
       "date": "1907-11-13",
       "dateVerified": true,
@@ -357,6 +376,7 @@
       ]
     },
     {
+      "id": "jubilee-wave-of-cure-recognitions",
       "year": 1907,
       "date": "1907–1913",
       "dateVerified": true,
@@ -368,6 +388,7 @@
       ]
     },
     {
+      "id": "beatification-of-bernadette-soubirous",
       "year": 1925,
       "date": "1925-06-14",
       "dateVerified": true,
@@ -380,6 +401,7 @@
       ]
     },
     {
+      "id": "canonization-of-bernadette-by-pius-xi",
       "year": 1933,
       "date": "1933-12-08",
       "dateVerified": true,
@@ -392,6 +414,7 @@
       ]
     },
     {
+      "id": "international-medical-committee-of-lourdes",
       "year": 1954,
       "date": "1954",
       "dateVerified": true,
@@ -404,6 +427,7 @@
       ]
     },
     {
+      "id": "consecration-of-the-underground-basilica",
       "year": 1958,
       "date": "1958-03-25",
       "dateVerified": true,
@@ -416,6 +440,7 @@
       ]
     },
     {
+      "id": "sister-bernadette-moriaus-cure-declared-the-70th",
       "year": 2018,
       "date": "2018-02-11",
       "dateVerified": true,
@@ -428,6 +453,7 @@
       ]
     },
     {
+      "id": "john-traynors-cure-declared-the-71st-recognized",
       "year": 2024,
       "date": "2024-12-08",
       "dateVerified": true,
@@ -439,6 +465,7 @@
       ]
     },
     {
+      "id": "antonia-racos-cure-declared-the-72nd-recognized",
       "year": 2025,
       "date": "2025-04-16",
       "dateVerified": true,
@@ -454,6 +481,7 @@
   ],
   "figures": [
     {
+      "id": "bernadette-soubirous",
       "name": "Bernadette Soubirous",
       "role": "The visionary: reported the 18 apparitions of 1858 at the Massabielle grotto, held to her account through civil and ecclesiastical interrogations, and entered the Sisters of Charity of Nevers in 1866. Beatified in 1925 and canonized on 8 December 1933 by Pius XI.",
       "dates": "1844–1879",
@@ -464,6 +492,7 @@
       ]
     },
     {
+      "id": "bertrand-severe-laurence",
       "name": "Bertrand-Sévère Laurence",
       "role": "Bishop of Tarbes, the diocese containing Lourdes. Opened the commission of inquiry on 28 July 1858 and issued the decree of 18 January 1862 judging that the apparitions were real — the founding act of the Church's approval of Lourdes.",
       "country": "France",
@@ -472,6 +501,7 @@
       ]
     },
     {
+      "id": "jacomet",
       "name": "Jacomet",
       "role": "Police commissioner of Lourdes in 1858; interrogated Bernadette on 21 February 1858. The civil authorities' skeptical interrogations are part of the contemporaneous documentation of the events. (His first name, given as Dominique in most accounts, is not stated on the Sanctuary page cited here.)",
       "country": "France",
@@ -480,6 +510,7 @@
       ]
     },
     {
+      "id": "pius-ix",
       "name": "Pius IX",
       "role": "Pope (1846–1878). Defined the dogma of the Immaculate Conception in the apostolic constitution Ineffabilis Deus of 8 December 1854 — four years before Bernadette reported the words \"I am the Immaculate Conception\" at the grotto.",
       "sources": [
@@ -487,6 +518,7 @@
       ]
     },
     {
+      "id": "pius-xi",
       "name": "Pius XI",
       "role": "Pope (1922–1939). Beatified Bernadette in 1925 and canonized her on 8 December 1933, the feast of the Immaculate Conception.",
       "sources": [
@@ -596,6 +628,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "lourdes-apparitions",
